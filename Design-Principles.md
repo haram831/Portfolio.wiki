@@ -63,7 +63,7 @@
 <img width="800" alt="AdobeColor-내 색상 테마 (3)" src="https://github.com/user-attachments/assets/b6f3c20f-e987-4a3b-bf23-316db2be6515" />
 
 ### color per project
-프로젝트의 썸네일 이미지에서 컬러 팔레트를 추풀하여 css 변수에 적용
+프로젝트의 썸네일 이미지에서 컬러 팔레트를 추출하여 css 변수에 적용
 #### examples
 <img height="500" alt="KakaoTalk_20260530_232135719" src="https://github.com/user-attachments/assets/e9274100-1552-4031-928e-2f4fe7f900fe" />
 <img height="500" alt="AdobeColor-내 색상 테마 (5)" src="https://github.com/user-attachments/assets/67607b4b-d356-452e-bb07-ed32591a0069" />
